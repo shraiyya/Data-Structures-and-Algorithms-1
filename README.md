@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [The-Streamliners/Data-Structures-and-Algorithms](https://github.com/The-Streamliners/Data-Structures-and-Algorithms). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 # Hacktoberfest DSA Repository
 
 
